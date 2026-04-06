@@ -70,29 +70,6 @@ services:
 
 ---
 
-## Experience
-
-| Period | Role | Company |
-|--------|------|---------|
-| 03/2024 – Present | Frontend Developer | Personizer GmbH (HR SaaS) |
-| 02/2023 – 02/2024 | Web Developer | Binarytec GmbH (POS Systems) |
-| 09/2022 – 01/2023 | Web Developer | STF Gruppe GmbH (Real Estate) |
-| 03/2020 – 07/2022 | Software Developer | Orgadata AG |
-
----
-
-## Stats
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=HotupanSandra&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117&title_color=4FC08D&icon_color=4FC08D&text_color=c9d1d9)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=HotupanSandra&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=4FC08D&text_color=c9d1d9)
-
-</div>
-
----
-
 ## Get in touch
 
 <div align="center">
